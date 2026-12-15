@@ -7,16 +7,16 @@
 
 #### ⭐ Recent Stars
 
-- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (3 days ago)
+- [Reukix/Reloc](https://github.com/Reukix/Reloc) - iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) (today)
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (4 days ago)
 - [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code (1 week ago)
 - [tangerineturtle1/NX2navi](https://github.com/tangerineturtle1/NX2navi) -  (2 weeks ago)
-- [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) - The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. (2 weeks ago)
+- [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) - The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. (3 weeks ago)
 - [interplains/Zero-Breach-Toolkit](https://github.com/interplains/Zero-Breach-Toolkit) - Free, offline checks for known mercenary spyware on Windows, Mac, Linux, iPhone and Android - plus the doors left open, suspicious links, emails, files and QR codes, your accounts, home network and nearby trackers. Apps with a window, 27 languages. Nothing leaves your computer. (3 weeks ago)
 - [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) - Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) &amp; ComfyUI Custom Node Plugin — Pose, Costume &amp; Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI &amp; ComfyUI support (中文 / EN / ไทย) (3 weeks ago)
 - [RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart) - Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时 (4 weeks ago)
-- [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) - Towards a More Autonomous Agent System (4 weeks ago)
+- [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) - Towards a More Autonomous Agent System (1 month ago)
 - [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) - dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 (1 month ago)
-- [unclebob/ub-mode](https://github.com/unclebob/ub-mode) -  (1 month ago)
 
 #### 👯 Check out some of my recent followers
 
