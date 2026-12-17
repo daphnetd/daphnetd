@@ -7,8 +7,8 @@
 
 #### ⭐ Recent Stars
 
-- [Reukix/Reloc](https://github.com/Reukix/Reloc) - iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) (1 day ago)
-- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (5 days ago)
+- [Reukix/Reloc](https://github.com/Reukix/Reloc) - iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) (2 days ago)
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (6 days ago)
 - [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code (1 week ago)
 - [tangerineturtle1/NX2navi](https://github.com/tangerineturtle1/NX2navi) -  (2 weeks ago)
 - [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) - The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. (3 weeks ago)
