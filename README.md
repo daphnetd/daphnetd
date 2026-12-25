@@ -7,10 +7,10 @@
 
 #### ⭐ Recent Stars
 
-- [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) - The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included. (today)
-- [nexu-io/opengame](https://github.com/nexu-io/opengame) - The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20&#43; coding agents (Claude Code, Codex, DeepSeek) with 100&#43; viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more). (3 days ago)
+- [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) - The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included. (1 day ago)
+- [nexu-io/opengame](https://github.com/nexu-io/opengame) - The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20&#43; coding agents (Claude Code, Codex, DeepSeek) with 100&#43; viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more). (4 days ago)
 - [Reukix/Reloc](https://github.com/Reukix/Reloc) - iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) (1 week ago)
-- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (1 week ago)
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (2 weeks ago)
 - [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code (2 weeks ago)
 - [tangerineturtle1/NX2navi](https://github.com/tangerineturtle1/NX2navi) -  (3 weeks ago)
 - [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) - The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. (1 month ago)
